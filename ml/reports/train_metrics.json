@@ -1,0 +1,27 @@
+{
+  "data": "fraudTrain.csv",
+  "sample": 1.0,
+  "train_rows": 1037340,
+  "valid_rows": 259335,
+  "fraud_rate": 0.00579,
+  "validation_pr_auc": {
+    "logistic_regression": 0.2876,
+    "gradient_boosting": 0.6708
+  },
+  "best_model": "gradient_boosting",
+  "thresholds_on_validation": {
+    "review": {
+      "threshold": 0.7267,
+      "flagged": 8014,
+      "precision": 0.1729,
+      "recall": 0.9012
+    },
+    "block": {
+      "threshold": 0.9972,
+      "flagged": 511,
+      "precision": 0.9022,
+      "recall": 0.2997
+    }
+  },
+  "sklearn_version": "1.9.1"
+}

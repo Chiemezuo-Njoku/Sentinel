@@ -1,0 +1,41 @@
+{
+  "model": "gradient_boosting",
+  "test_rows": 555719,
+  "test_fraud_rate": 0.00386,
+  "pr_auc": 0.593,
+  "pr_auc_vs_random": 153.6,
+  "review": {
+    "threshold": 0.7267,
+    "flagged": 16556,
+    "flagged_pct": 0.0298,
+    "fraud_caught": 1881,
+    "fraud_missed": 264,
+    "false_alarms": 14675,
+    "precision": 0.1136,
+    "recall": 0.8769,
+    "fraud_dollars_caught": 1098433.25,
+    "fraud_dollars_total": 1133324.68
+  },
+  "block": {
+    "threshold": 0.9972,
+    "flagged": 700,
+    "flagged_pct": 0.0013,
+    "fraud_caught": 609,
+    "fraud_missed": 1536,
+    "false_alarms": 91,
+    "precision": 0.87,
+    "recall": 0.2839,
+    "fraud_dollars_caught": 564422.48,
+    "fraud_dollars_total": 1133324.68
+  },
+  "feature_importance": {
+    "amount": 0.6114,
+    "is_night": 0.3431,
+    "hour": 0.085,
+    "amt_vs_avg": 0.0815,
+    "txns_last_1h": 0.041,
+    "is_new_card": 0.0019,
+    "has_history": 0.0,
+    "txns_last_10m": -0.0013
+  }
+}

@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+stripe
+python-dotenv
+joblib
+scikit-learn==1.9.1
+pandas
+numpy
+httpx2
+pytest
